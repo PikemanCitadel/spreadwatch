@@ -9,3 +9,7 @@ type OrderBook struct {
 	Ask      float64
 }
 
+type Connector interface {
+	Watch(ctx context.Context, symbol string) (<-chan OrderBook, error)
+	Name() string
+}
