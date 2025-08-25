@@ -1,0 +1,7 @@
+github.com/gorilla/websocket v1.5.0 h1:PPwGk2jz7M5eo9nrUtS82VqGQTVnLtVMZTnqyDlC1ys=
+github.com/gorilla/websocket v1.5.0/go.mod h1:K5jgftcW21RCAaoIs1kXQLVzAgPw4pGiZjtiKiZ23L8=
+github.com/shopspring/decimal v1.3.1 h1:2Upl1Wjcyy1O06oY3mXJkG2RvkLd7ZzDaxgWJjJ4d28=
+github.com/shopspring/decimal v1.3.1/go.mod h1:DKyaxS/u4PfsV2cx14A2kTLx9JgZJ6H2cW6+Y3lqZ38=
+gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZQQWc21s5x9iVzC+s=
+gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHbwgdGqHsPN1xAJgzzNVZgh+EshV1c=
+gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyz7z7BKSqu6qspG6u++Gi+A/3L2G9Y7D/n2i1SQU=
