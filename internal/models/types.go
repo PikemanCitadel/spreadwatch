@@ -10,3 +10,7 @@ type OrderBook struct {
 	Timestamp time.Time
 }
 
+type PriceLevel struct {
+	Price  float64
+	Amount float64
+}
