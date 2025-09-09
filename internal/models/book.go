@@ -7,3 +7,10 @@ type Side struct {
 	Amount float64
 }
 
+type OrderBook struct {
+	Exchange string
+	Symbol   string
+	Asks     []Side
+	Bids     []Side
+	Time     time.Time
+}
