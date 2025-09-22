@@ -17,3 +17,7 @@ func NewLogger() *Logger {
 	}
 }
 
+func (l *Logger) Info(msg string, args ...interface{}) {
+	l.Printf("[%s] INFO  %s", time.Now().Format("15:04:05"), fmt.Sprintf(msg, args...))
+}
+
