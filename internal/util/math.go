@@ -15,3 +15,9 @@ func PercentDiff(a, b float64) float64 {
 	return ((b - a) / a) * 100
 }
 
+func Min(a, b float64) float64 {
+	if a < b {
+		return a
+	}
+	return b
+}
