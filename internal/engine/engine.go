@@ -10,3 +10,9 @@ type Engine struct {
 	books map[string]map[string]models.OrderBook
 }
 
+func New() *Engine {
+	return &Engine{
+		books: make(map[string]map[string]models.OrderBook),
+	}
+}
+
