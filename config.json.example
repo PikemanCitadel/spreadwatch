@@ -1,0 +1,19 @@
+{
+  "poll_interval_ms": 2000,
+  "exchanges": [
+    {
+      "name": "binance",
+      "symbols": ["BTCUSDT", "ETHUSDT"],
+      "api_key": "your_key_here",
+      "api_secret": "your_secret_here"
+    },
+    {
+      "name": "kraken",
+      "symbols": ["XXBTZUSD"],
+      "api_key": "",
+      "api_secret": ""
+    }
+  ],
+  "min_spread_pct": 0.5,
+  "debug": false
+}
