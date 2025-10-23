@@ -16,3 +16,11 @@ func New() *Engine {
 	}
 }
 
+func (e *Engine) Process(b models.OrderBook) {
+	e.mu.Lock()
+	defer e.mu.Unlock()
+	if e.books[b.Symbol] == nil {
+		e.books[b.Symbol] = make(map[string]models.OrderBook)
+	}
+	e.books[b.Symbol][b.Exchange] = b
+}
