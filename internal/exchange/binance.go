@@ -14,3 +14,9 @@ type BinanceWatcher struct {
 	symbol string
 }
 
+func NewBinance(symbol string) *BinanceWatcher {
+	return &BinanceWatcher{
+		symbol: strings.ToLower(symbol),
+	}
+}
+
