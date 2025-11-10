@@ -10,3 +10,5 @@ import (
 
 type Binance struct{}
 
+func (b *Binance) Name() string { return "binance" }
+
