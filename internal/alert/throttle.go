@@ -13,3 +13,10 @@ type Throttler struct {
 	interval time.Duration
 }
 
+func NewThrottler(interval time.Duration) *Throttler {
+	return &Throttler{
+		lastSent: make(map[string]time.Time),
+		interval: interval,
+	}
+}
+
