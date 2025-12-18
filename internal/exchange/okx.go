@@ -14,3 +14,7 @@ type OKXClient struct {
 	conn *websocket.Conn
 }
 
+func NewOKXClient() *OKXClient {
+	return &OKXClient{}
+}
+
