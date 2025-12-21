@@ -18,3 +18,16 @@ func NewOKXClient() *OKXClient {
 	return &OKXClient{}
 }
 
+func (o *OKXClient) Subscribe(ctx context.Context, symbols []string) (chan models.OrderBook, error) {
+	u := url.URL{Scheme: "wss", Host: "ws.okx.com:8443", Path: "/ws/v5/public"}
+	c, _, err := websocket.DefaultDialer.Dial(u.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+	o.conn = c
+
+	ch := make(chan models.OrderBook, 100)
+	go o.readLoop(ch)
+	return ch, nil
+}
+
