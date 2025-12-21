@@ -20,3 +20,16 @@ func NewThrottler(interval time.Duration) *Throttler {
 	}
 }
 
+func (t *Throttler) Allow(key string) bool {
+	t.mu.Lock()
+	defer t.mu.Unlock()
+
+	now := time.Now()
+	last, ok := t.lastSent[key]
+	if !ok || now.Sub(last) > t.interval {
+		t.lastSent[key] = now
+		return true
+	}
+
+	return false
+}
