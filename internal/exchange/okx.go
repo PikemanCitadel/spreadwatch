@@ -31,3 +31,14 @@ func (o *OKXClient) Subscribe(ctx context.Context, symbols []string) (chan model
 	return ch, nil
 }
 
+func (o *OKXClient) readLoop(ch chan models.OrderBook) {
+	defer close(ch)
+	for {
+		_, msg, err := o.conn.ReadMessage()
+		if err != nil {
+			return
+		}
+		// TODO: parse okx specific v5 format
+		fmt.Println(string(msg))
+	}
+}
