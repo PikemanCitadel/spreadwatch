@@ -1,7 +1,14 @@
-github.com/gorilla/websocket v1.5.0 h1:PPwGk2jz7M5eo9nrUtS82VqGQTVnLtVMZTnqyDlC1ys=
-github.com/gorilla/websocket v1.5.0/go.mod h1:K5jgftcW21RCAaoIs1kXQLVzAgPw4pGiZjtiKiZ23L8=
+github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
+github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
+github.com/gorilla/websocket v1.5.1 h1:gm9WKO1S48K4zDxT80m9nNfV/c2yZ48aE4z1uH3d5tE=
+github.com/gorilla/websocket v1.5.1/go.mod h1:xRJs2jLnUMN3RcycLqK8wQMS70J/+HnKuetJIp+tK4Q=
+github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZqzsd=
+github.com/pmezard/go-difflib v1.0.0/go.mod h1:i9UNnmAgSIDQnmh4nVOTtyjPjqd7F56uwMTuzqXvd4M=
 github.com/shopspring/decimal v1.3.1 h1:2Upl1Wjcyy1O06oY3mXJkG2RvkLd7ZzDaxgWJjJ4d28=
 github.com/shopspring/decimal v1.3.1/go.mod h1:DKyaxS/u4PfsV2cx14A2kTLx9JgZJ6H2cW6+Y3lqZ38=
+github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAn7GcJxzAfDQZ21DZ19ot/0JxcE=
+github.com/stretchr/testify v1.8.4 h1:CcU5rRFycvbCTOc1afb2W8BfC4n8GvTpwD7L+9K/t+0=
+github.com/stretchr/testify v1.8.4/go.mod h1:sz/pkPZCxXQnJd91M138O4vTHqJ/pGf2N98w7sY2jIg=
 gopkg.in/check.v1 v0.0.0-20161208181325-20d25e280405/go.mod h1:Co6ibVJAznAaIkqp8huTwlJQCZQQWc21s5x9iVzC+s=
 gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHbwgdGqHsPN1xAJgzzNVZgh+EshV1c=
 gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyz7z7BKSqu6qspG6u++Gi+A/3L2G9Y7D/n2i1SQU=
