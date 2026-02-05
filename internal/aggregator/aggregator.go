@@ -13,3 +13,8 @@ type Quote struct {
 	LastSeen time.Time
 }
 
+type Aggregator struct {
+	mu     sync.RWMutex
+	quotes map[string]map[string]Quote
+}
+
