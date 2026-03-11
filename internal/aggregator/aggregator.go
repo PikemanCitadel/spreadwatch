@@ -18,3 +18,9 @@ type Aggregator struct {
 	quotes map[string]map[string]Quote
 }
 
+func New() *Aggregator {
+	return &Aggregator{
+		quotes: make(map[string]map[string]Quote),
+	}
+}
+
