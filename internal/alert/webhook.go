@@ -17,3 +17,10 @@ type payload struct {
 	Content string `json:"content"`
 }
 
+func NewWebhook(url string) *WebhookClient {
+	return &WebhookClient{
+		URL:     url,
+		Timeout: 5 * time.Second,
+	}
+}
+
