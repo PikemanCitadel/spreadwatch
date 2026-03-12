@@ -24,3 +24,19 @@ func NewWebhook(url string) *WebhookClient {
 	}
 }
 
+func (w *WebhookClient) Send(msg string) error {
+	p := payload{Content: msg}
+	data, _ := json.Marshal(p)
+
+	ctx := http.Client{Timeout: w.Timeout}
+	res, err := ctx.Post(w.URL, "application/json", bytes.NewBuffer(data))
+	if err != nil {
+		return err
+	}
+	defer res.Body.Close()
+
+	if res.StatusCode > 299 {
+		return fmt.Errorf("webhook returned %d", res.StatusCode)
+	}
+	return nil
+}
