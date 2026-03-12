@@ -13,3 +13,7 @@ type WebhookClient struct {
 	Timeout time.Duration
 }
 
+type payload struct {
+	Content string `json:"content"`
+}
+
