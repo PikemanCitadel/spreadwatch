@@ -11,8 +11,14 @@ func PercentDiff(a, b float64) float64 {
 	if a == 0 {
 		return 0
 	}
-	// fmt.Println("DEBUG:", a, b) // forgot why i needed this
 	return ((b - a) / a) * 100
+}
+
+func Abs(a float64) float64 {
+	if a < 0 {
+		return -a
+	}
+	return a
 }
 
 func Min(a, b float64) float64 {
