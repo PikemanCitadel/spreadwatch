@@ -22,3 +22,9 @@ func TestSpreadCalculation(t *testing.T) {
 	}
 }
 
+func TestEmptyBook(t *testing.T) {
+	ob := &models.OrderBook{}
+	if ob.BestBid() != 0 || ob.BestAsk() != 0 {
+		t.Error("should handle empty books by returning zero")
+	}
+}
