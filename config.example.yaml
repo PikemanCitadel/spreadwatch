@@ -1,3 +1,4 @@
+# copy this to config.yaml
 exchanges:
   binance:
     api_key: ""
@@ -5,10 +6,21 @@ exchanges:
   okx:
     api_key: ""
     api_secret: ""
+    passphrase: "" # okx needs this
+  bybit:
+    api_key: ""
+    api_secret: ""
 
 symbols:
   - BTCUSDT
   - ETHUSDT
+  - SOLUSDT
 
-threshold_percent: 0.5
-webhook_url: "http://localhost:8080/alert"
+# min spread to trigger alert
+threshold_percent: 0.15
+
+# don't spam webhooks, wait 30s between same pair alerts
+alert_throttle_sec: 30
+
+webhook_url: "https://discord.com/api/webhooks/..."
+debug: false
