@@ -22,3 +22,7 @@ type bybitFrame struct {
 	Ts int64 `json:"ts"`
 }
 
+type BybitWatcher struct {
+	symbol string
+}
+
