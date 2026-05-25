@@ -26,3 +26,7 @@ type BybitWatcher struct {
 	symbol string
 }
 
+func NewBybit(symbol string) *BybitWatcher {
+	return &BybitWatcher{symbol: symbol}
+}
+
