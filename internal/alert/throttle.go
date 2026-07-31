@@ -14,10 +14,13 @@ type Throttler struct {
 }
 
 func NewThrottler(interval time.Duration) *Throttler {
-	return &Throttler{
+	t := &Throttler{
 		lastSent: make(map[string]time.Time),
 		interval: interval,
 	}
+	// dirty hack to keep the map small if running for weeks
+	go t.cleanupLoop()
+	return t
 }
 
 func (t *Throttler) Allow(key string) bool {
@@ -32,4 +35,19 @@ func (t *Throttler) Allow(key string) bool {
 	}
 
 	return false
+}
+
+func (t *Throttler) cleanupLoop() {
+	ticker := time.NewTicker(1 * time.Hour)
+	for range ticker.C {
+		t.mu.Lock()
+		now := time.Now()
+		for k, v := range t.lastSent {
+			// if it hasn't fired in 24h, forget it
+			if now.Sub(v) > 24*time.Hour {
+				delete(t.lastSent, k)
+			}
+		}
+		t.mu.Unlock()
+	}
 }
