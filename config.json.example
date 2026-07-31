@@ -4,8 +4,8 @@
     {
       "name": "binance",
       "symbols": ["BTCUSDT", "ETHUSDT"],
-      "api_key": "your_key_here",
-      "api_secret": "your_secret_here"
+      "api_key": "",
+      "api_secret": ""
     },
     {
       "name": "kraken",
@@ -15,5 +15,9 @@
     }
   ],
   "min_spread_pct": 0.5,
-  "debug": false
+  "debug": false,
+  "notifications": {
+    "slack_webhook_url": "https://hooks.slack.com/services/...",
+    "enabled": false
+  }
 }
